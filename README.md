@@ -38,7 +38,8 @@ Aspiring to study Mechanical or Mechatronic Engineering.
     </td>
   </tr>
     <tr>
-    <td align="center" colspan="2">
+     <tr>
+    <td align="center" width="50%">
       <h3>Robotic Desk Arm</h3>
       <p>A desk-sized robotic arm designed around cycloidal drives, with a mount for a gripper or suction tool. A key design challenge was balancing the weight as the arm extends within the motors' limits.</p>
       <p>
@@ -47,6 +48,16 @@ Aspiring to study Mechanical or Mechatronic Engineering.
         <img src="https://img.shields.io/badge/3D_Printing-green?style=flat"/>
       </p>
       <a href="https://github.com/AryaPremanand/Robotic-Desk-Arm---Cyclodial-drives">View Project →</a>
+    </td>
+    <td align="center" width="50%">
+      <h3>Quadcopter Drone</h3>
+      <p>A custom X-shaped drone frame with a central battery bay, weight-saving cutouts, and room to zip-tie the PCB and ESP32 on top.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=flat&logo=autodesk&logoColor=white"/>
+        <img src="https://img.shields.io/badge/3D_Printing-green?style=flat"/>
+      </p>
+      <a href="https://github.com/AryaPremanand/YOUR-DRONE-REPO">View Project →</a>
     </td>
   </tr>
 </table>
