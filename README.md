@@ -57,7 +57,7 @@ Aspiring to study Mechanical or Mechatronic Engineering.
         <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=flat&logo=autodesk&logoColor=white"/>
         <img src="https://img.shields.io/badge/3D_Printing-green?style=flat"/>
       </p>
-      <a href="https://github.com/AryaPremanand/YOUR-DRONE-REPO">View Project →</a>
+      <a href="https://github.com/AryaPremanand/Skeleton-of-Compact-Drone---ESP32">View Project →</a>
     </td>
   </tr>
 </table>
