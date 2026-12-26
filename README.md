@@ -37,6 +37,18 @@ Aspiring to study Mechanical or Mechatronic Engineering at the University of Wat
       <a href="https://github.com/AryaPremanand/Color-Memory-game">View Project →</a>
     </td>
   </tr>
+    <tr>
+    <td align="center" colspan="2">
+      <h3>Robotic Desk Arm</h3>
+      <p>A desk-sized robotic arm designed around cycloidal drives, with a mount for a gripper or suction tool. A key design challenge was balancing the weight as the arm extends within the motors' limits.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Fusion_360-0696D7?style=flat&logo=autodesk&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cycloidal_Drives-555555?style=flat"/>
+        <img src="https://img.shields.io/badge/3D_Printing-green?style=flat"/>
+      </p>
+      <a href="https://github.com/AryaPremanand/Robotic-Desk-Arm---Cyclodial-drives">View Project →</a>
+    </td>
+  </tr>
 </table>
 
 # Get in Touch 📬
