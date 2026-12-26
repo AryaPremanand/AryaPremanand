@@ -4,7 +4,7 @@
 
 # About Me
 I'm a High School student passionate about robotics, mechanical engineering, and physical design. I'm currently building expanding my expertise and knowledge by taking on robotics projects using Arduino and 3D Printed design. Uploading my journey by posting my projects through this GitHub page.
-Aspiring to study Mechanical or Mechatronic Engineering at the University of Waterloo or McMaster University.
+Aspiring to study Mechanical or Mechatronic Engineering.
 
 # My Skills
 - Mechanical design (AutoDesk Software and 3D printing experience)
